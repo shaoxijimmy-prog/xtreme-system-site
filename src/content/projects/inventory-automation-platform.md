@@ -21,4 +21,6 @@ The inventory platform is designed to reduce repeat entry while preserving techn
 - Product draft generation from approved data
 - Export-ready records for store workflows
 
-The first production target is a simple static workflow with clear data handoff points before any database or login layer is added.
+The work is in development. A camera-led intake workbench supports product photography and barcode capture, while AI-assisted listing drafts require a human review of specifications and condition. A read-only supplier snapshot lookup supports product comparisons; stock and cost must still be confirmed at the supplier. Marketplace reconciliation and measured production improvements remain separate validation tasks.
+
+See the [public ecommerce automation case study](https://xtreme-systems.com/case-studies/xtreme-systems-ecommerce-automation) and [practical intake checklist](/blog/barcode-to-listing-refurbished-computers/) for the method and caveats.

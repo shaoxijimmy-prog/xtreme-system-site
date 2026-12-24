@@ -1,5 +1,11 @@
 export const labUpdates = [
   {
+    date: '2026-12-25',
+    title: 'From barcode to listing: a practical computer intake checklist',
+    summary: 'A practical guide to exact device IDs, condition and battery checks, product photos, read-only supplier snapshots and reviewed listing drafts. Current workflow development is documented separately; no measured production outcome is claimed.',
+    href: '/blog/barcode-to-listing-refurbished-computers/'
+  },
+  {
     date: '2026-06-02',
     title: 'Docking station comparison guide',
     summary: 'Compared the refurbished USB-C, Thunderbolt, Surface, Dell, Lenovo, HP, Targus, Belkin, Toshiba, OWC, and Elgato docks currently visible on the store.',

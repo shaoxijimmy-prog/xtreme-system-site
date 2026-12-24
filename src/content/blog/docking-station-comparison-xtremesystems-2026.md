@@ -9,7 +9,7 @@ categories:
 
 The docking station shelf can look simple until the laptop is on the bench. USB-C, Thunderbolt, Surface Connect, universal USB docks, power delivery, monitor limits, and brand-specific workstation docks all overlap.
 
-This guide compares the docking stations currently visible on xtremesystems.co.nz. The main source list is the XtremeSystems Docking station collection, which showed 20 products at the time of checking, plus the Dell TB16 product page that is also listed on the store under Dell/all products.
+This guide compares docking stations listed on xtremesystems.co.nz when researched in June 2026. Prices and stock in the table are a dated snapshot, not December 2026 availability. Confirm current price, included power adapter and compatible laptop before purchasing. The main source list is the XtremeSystems Docking station collection, which showed 20 products at the time of checking, plus the Dell TB16 product page that is also listed on the store under Dell/all products.
 
 Stock changes quickly, so use this as a buying guide first and a price snapshot second.
 
